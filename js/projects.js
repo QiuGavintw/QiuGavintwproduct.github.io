@@ -437,6 +437,41 @@
         "模組化拆分 storage、timer、teams、scoring、history、ui、export",
         "分數草稿、歷史紀錄與介面設定全部本機保存，不清空不會遺失"
       ]
+    },
+    {
+      id: "fsfms",
+      slug: "fsfms",
+      title: "果實外型與水流模擬器",
+      shortDescription:
+        "瀏覽器即時 3D 漂浮模擬，比較五種果實外型在流速與波浪下之移動與旋轉行為。",
+      description:
+        "「果實外型與水流運動物理模擬器（FSFMS）」以瀏覽器即時 3D 模擬五種果實外型（球形、橢球、紡錘、四稜橄欖、自訂）在水流與波浪下的漂浮、移動與旋轉行為。採用半經驗 + 局部表面積分模型（浮力、阻力、附加質量、旋轉），並以 Cd(Re,攻角) 校準查表與 V2 模型預測做自我一致性驗證；含週期性海域、定時停止、平均速度指標與 CSV 匯出。",
+      categories: ["模擬", "工具"],
+      technologies: ["TypeScript", "Vite", "Three.js", "Vitest"],
+      thumbnail: "assets/thumbnails/fsfms.svg",
+      screenshots: [],
+      external: true,
+      detailPage: "https://github.com/QiuGavintw/fsfms",
+      demoUrl: "https://github.com/QiuGavintw/fsfms",
+      githubUrl: "https://github.com/QiuGavintw/fsfms",
+      createdAt: "2026-12-09",
+      updatedAt: "2026-12-09",
+      featured: false,
+      accent: "#2f9e94",
+      features: [
+        "五種外型參數化幾何（球/橢球/紡錘/四稜/自訂輪廓）與體積/質心/慣量數值積分",
+        "暫態浮力、阻力、附加質量與旋轉動力學，固定步長整合（1/240s）",
+        "線性波浪側向推離＋週期性海域，果實可在固定視角內持續穿過海域",
+        "Cd(Re,攻角) 校準查表框架（球形有依據；非球形估算、未以真實 CFD 驗證）",
+        "V2 模型預測＋V×U 掃掠矩陣＋自我一致性檢查（收斂、a0 解析對照）",
+        "指標 HUD、速度–時間圖表、CSV 匯出（含中繼資料）與 30 項單元測試"
+      ],
+      highlights: [
+        "純瀏覽器即時渲染（Three.js），無需安裝即可於 dev server 開啟",
+        "物理模型透明、可擴展：換外型/換 Cd 表不需改引擎",
+        "文件完整：研究/物理/幾何/架構/驗證/規劃共 19+ 份文件",
+        "非球形數值明確標註「未以真實 CFD 驗證、待確認」，不偽充精度"
+      ]
     }
   ];
 

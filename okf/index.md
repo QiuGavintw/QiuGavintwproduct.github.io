@@ -27,8 +27,13 @@ okf_version: "0.2"
   - 功能：米色主題互動網頁、TF-IDF bigram 相似度矩陣、OKF v0.2 知識庫、GitHub Actions 每日自動刷新
 
 * [教室座位編排工具](projects/storing-seat.md) - 純前端教室座位抽號排座工具，支援 CSV/Excel 匯入、多格式匯出
-  - 線上版：[GitHub Pages](https://qiugavintw.github.io/storing-seat/)
-  - 資料集：[GitHub Repo](https://github.com/QiuGavintw/storing-seat)
+   - 線上版：[GitHub Pages](https://qiugavintw.github.io/storing-seat/)
+   - 資料集：[GitHub Repo](https://github.com/QiuGavintw/storing-seat)
+
+* [果實外型與水流模擬器（FSFMS）](projects/fsfms.md) - 瀏覽器即時 3D 漂浮模擬，比較五種外型在流速/波浪下之移動與旋轉；含 Cd(Re,攻角) 校準查表與 V2 模型預測
+   - 原始碼：[GitHub Repo](https://github.com/QiuGavintw/fsfms)
+   - 執行：`npm install` 後 `npm run dev`；驗證腳本 `npm run validate` / `npm run self-consistency`
+   - 技術：TypeScript、Vite、Three.js、Vitest（30 項單元測試）
 
 ## 關於
 
