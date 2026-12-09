@@ -4,8 +4,8 @@ title: 果實外型與水流模擬器
 description: 瀏覽器即時 3D 漂浮模擬，比較五種果實外型在流速與波浪下之移動與旋轉；含 Cd(Re,攻角) 校準查表與 V2 模型預測。
 tags: [模擬, 物理, 工具, Three.js]
 status: stable
-resource: https://github.com/QiuGavintw/fsfms
-demo: https://github.com/QiuGavintw/fsfms
+resource: https://qiugavintw.github.io/fsfms/
+demo: https://qiugavintw.github.io/fsfms/
 github: https://github.com/QiuGavintw/fsfms
 generated: { by: human:qiugavin, at: 2026-12-09T00:00:00Z }
 ---
